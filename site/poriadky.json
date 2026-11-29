@@ -1,6 +1,142 @@
 {
   "schedules": [
     {
+      "start": "2026-11-30",
+      "end": "2026-12-06",
+      "source": "https://www.mojakomunita.sk/web/gkc-farnost-sambron/poriadok-bohosluzieb/-/blogs/liturgicky-pori-465",
+      "days": [
+        {
+          "date": "2026-11-30",
+          "feast": "Sv. ap. Andrej Prvopovolaný",
+          "events": [
+            {
+              "time": "17:30",
+              "town": "Šambron",
+              "details": [
+                "+ Štefan s panych./výročná/",
+                "(r.Hudákova)"
+              ]
+            }
+          ],
+          "notes": []
+        },
+        {
+          "date": "2026-12-01",
+          "feast": "Sv.prorok Nahum",
+          "events": [
+            {
+              "time": "08:00",
+              "town": "Šambron",
+              "details": [
+                "+ Anna Hardoňová 122",
+                "(d.K.Lukacková)"
+              ]
+            }
+          ],
+          "notes": []
+        },
+        {
+          "date": "2026-12-02",
+          "feast": "Sv.prorok Habakuk",
+          "events": [],
+          "notes": [],
+          "message": "Svätá liturgia nebude."
+        },
+        {
+          "date": "2026-12-03",
+          "feast": "Sv.prorok Sofoniáš",
+          "events": [
+            {
+              "time": "09:00",
+              "town": "Bajerovce",
+              "details": [
+                "+ Irena, Ján, …",
+                "(r.Nájmikova)"
+              ]
+            },
+            {
+              "time": "17:30",
+              "town": "Šambron",
+              "details": [
+                "* jub.Anna s rod.",
+                "(r.Mindekova 78)"
+              ]
+            }
+          ],
+          "notes": []
+        },
+        {
+          "date": "2026-12-04",
+          "feast": "Sv.veľkomuč. Barbora Prep.Ján Damaský",
+          "events": [
+            {
+              "time": "15:45",
+              "town": "Hromoš",
+              "details": [
+                "+ Štefan, Zuzana, ...",
+                "(r.Gerykova)",
+                "/slov./"
+              ]
+            },
+            {
+              "time": "17:30",
+              "town": "Šambron",
+              "details": [
+                "+ Božena, Vladislav,Peter",
+                "(r.Kopčákova 2)"
+              ]
+            }
+          ],
+          "notes": []
+        },
+        {
+          "date": "2026-12-05",
+          "feast": "Prep.o.Sáva Posvätný",
+          "events": [
+            {
+              "time": "09:00",
+              "town": "Šambron",
+              "details": [
+                "+ Jozef, Helena s panych.",
+                "/ výročná/",
+                "(r.Sokolova 28)"
+              ]
+            }
+          ],
+          "notes": []
+        },
+        {
+          "date": "2026-12-06",
+          "feast": "XXVIII.po 50-ici Sv.o.Mikuláš Divorvorca z Myry",
+          "events": [
+            {
+              "time": "08:00",
+              "town": "Hromoš",
+              "details": [
+                "* Mikuláš s rod.",
+                "(r.Rybovičova)"
+              ]
+            },
+            {
+              "time": "09:15",
+              "town": "Bajerovce",
+              "details": [
+                "* rod.Kundrátova 24"
+              ]
+            },
+            {
+              "time": "10:30",
+              "town": "Šambron",
+              "details": [
+                "* veriaci farnosti /csl./"
+              ]
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
       "start": "2026-11-23",
       "end": "2026-11-29",
       "source": "https://www.mojakomunita.sk/web/gkc-farnost-sambron/poriadok-bohosluzieb/-/blogs/liturgicky-pori-464",
@@ -790,6 +926,6 @@
       "links": []
     }
   ],
-  "lastCheckedAt": "2026-11-29T20:04:13+01:00",
+  "lastCheckedAt": "2026-11-29T21:58:43+01:00",
   "partialCheck": false
 }
