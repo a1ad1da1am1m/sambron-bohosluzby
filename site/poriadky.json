@@ -1,6 +1,148 @@
 {
   "schedules": [
     {
+      "start": "2026-12-07",
+      "end": "2026-12-13",
+      "source": "https://www.mojakomunita.sk/web/gkc-farnost-sambron/poriadok-bohosluzieb/-/blogs/liturgicky-pori-466",
+      "days": [
+        {
+          "date": "2026-12-07",
+          "feast": "Sv.Ambroz",
+          "events": [
+            {
+              "time": "17:30",
+              "town": "Šambron",
+              "details": [
+                "+ Helena Hricková 69",
+                "(r.Mindekova 83)"
+              ]
+            }
+          ],
+          "notes": []
+        },
+        {
+          "date": "2026-12-08",
+          "feast": "Počatie MP OY Sv.Annou /ZAČATIJE/ (prikáz.sviatok) = myrovanie =",
+          "events": [
+            {
+              "time": "15:45",
+              "town": "Hromoš",
+              "details": [
+                "* rod.Hrickova",
+                "(r.Príhodova 75)"
+              ]
+            },
+            {
+              "time": "17:00",
+              "town": "Bajerovce",
+              "details": [
+                "* rod.Sekerákova 121"
+              ]
+            },
+            {
+              "time": "18:15",
+              "town": "Šambron",
+              "details": [
+                "* veriaci farnosti"
+              ]
+            }
+          ],
+          "notes": []
+        },
+        {
+          "date": "2026-12-09",
+          "feast": "Prep.o.Patapios",
+          "events": [
+            {
+              "time": "17:30",
+              "town": "Šambron",
+              "details": [
+                "+ Mária Petrusová 85",
+                "(d.Š.Petrus 29)"
+              ]
+            }
+          ],
+          "notes": []
+        },
+        {
+          "date": "2026-12-10",
+          "feast": "Sv.muč.Ménas a ost.",
+          "events": [
+            {
+              "time": "09:00",
+              "town": "Šambron",
+              "details": [
+                "+ Ján, Anna, …",
+                "(r.Legnavska)"
+              ]
+            }
+          ],
+          "notes": []
+        },
+        {
+          "date": "2026-12-11",
+          "feast": "Prep.o.Daniel Stĺpnik",
+          "events": [
+            {
+              "time": "17:30",
+              "town": "Šambron",
+              "details": [
+                "+ Ján, Anna Sokoloví",
+                "(r.Kotrusova)"
+              ]
+            }
+          ],
+          "notes": [
+            "/slov./"
+          ]
+        },
+        {
+          "date": "2026-12-12",
+          "feast": "Prep.o.Spiridon",
+          "events": [
+            {
+              "time": "09:00",
+              "town": "Šambron",
+              "details": [
+                "+ Anna Hardoňová 122",
+                "(r.Gačova)"
+              ]
+            }
+          ],
+          "notes": []
+        },
+        {
+          "date": "2026-12-13",
+          "feast": "Sv.Praotcov",
+          "events": [
+            {
+              "time": "08:00",
+              "town": "Šambron",
+              "details": [
+                "* veriaci farnosti /slov./"
+              ]
+            },
+            {
+              "time": "09:15",
+              "town": "Bajerovce",
+              "details": [
+                "* Simona, Stanislav, ...",
+                "(r.Kormošova)"
+              ]
+            },
+            {
+              "time": "10:30",
+              "town": "Hromoš",
+              "details": [
+                "* Olívia (r.Kočiš - Bagoo)"
+              ]
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
       "start": "2026-11-30",
       "end": "2026-12-06",
       "source": "https://www.mojakomunita.sk/web/gkc-farnost-sambron/poriadok-bohosluzieb/-/blogs/liturgicky-pori-465",
@@ -769,6 +911,6 @@
       "links": []
     }
   ],
-  "lastCheckedAt": "2026-12-06T15:59:11+01:00",
+  "lastCheckedAt": "2026-12-06T17:58:22+01:00",
   "partialCheck": false
 }
