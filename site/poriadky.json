@@ -1,6 +1,166 @@
 {
   "schedules": [
     {
+      "start": "2026-12-14",
+      "end": "2026-12-20",
+      "source": "https://www.mojakomunita.sk/web/gkc-farnost-sambron/poriadok-bohosluzieb/-/blogs/liturgicky-pori-467",
+      "days": [
+        {
+          "date": "2026-12-14",
+          "feast": "Sv.muč.Tyrsos a ost.",
+          "events": [
+            {
+              "time": "17:30",
+              "town": "Šambron",
+              "details": [
+                "+ Ľuboš Ridilla",
+                "(r.Bučkova)"
+              ]
+            }
+          ],
+          "notes": []
+        },
+        {
+          "date": "2026-12-15",
+          "feast": "Sv.hieromuč. Eleuterios a ost",
+          "events": [
+            {
+              "time": "15:15",
+              "town": "Bajerovce",
+              "details": [
+                "spoveď chorých"
+              ],
+              "label": "spoveď chorých"
+            },
+            {
+              "time": "15:45",
+              "town": "Bajerovce",
+              "details": [
+                "* Michal, Helena, ...",
+                "(r.Sekerákova 23)"
+              ]
+            },
+            {
+              "time": "17:30",
+              "town": "Šambron",
+              "details": [
+                "+ Ján Šmindák s panych.",
+                "(r.Rybovičova)"
+              ]
+            }
+          ],
+          "notes": []
+        },
+        {
+          "date": "2026-12-16",
+          "feast": "Sv.prorok Aggeus SPOVEDANIE PRED SVIATKAMI",
+          "events": [
+            {
+              "time": "08:00",
+              "town": "Šambron",
+              "details": [
+                "spoveď chorých - zdola hore obcou"
+              ],
+              "label": "spoveď chorých - zdola hore obcou"
+            },
+            {
+              "time": "15:00",
+              "town": "Hromoš",
+              "details": [
+                "+ Ján, Ján, Mária",
+                "(d.bohuznáma)"
+              ]
+            },
+            {
+              "time": "17:30",
+              "town": "Šambron",
+              "details": [
+                "+ Mária Petrusová 85",
+                "(r.Kormošova)"
+              ]
+            }
+          ],
+          "notes": []
+        },
+        {
+          "date": "2026-12-17",
+          "feast": "Sv.prorok Daniel a traja mládenci",
+          "events": [
+            {
+              "time": "09:00",
+              "town": "Šambron",
+              "details": [
+                "+ Mária, Peter Buchoveckí",
+                "(r.Jarinčíkova 31)"
+              ]
+            }
+          ],
+          "notes": []
+        },
+        {
+          "date": "2026-12-18",
+          "feast": "Sv.muč.Sebastián a ost.",
+          "events": [
+            {
+              "time": "17:30",
+              "town": "Šambron",
+              "details": [
+                "* jub.Radovan",
+                "(r.Obrochtova)"
+              ]
+            }
+          ],
+          "notes": [
+            "/slov./"
+          ]
+        },
+        {
+          "date": "2026-12-19",
+          "feast": "Sv.muč.Bonifác",
+          "events": [
+            {
+              "time": "07:00",
+              "town": "Šambron",
+              "details": [
+                "+ Mária Petrusová 85",
+                "(d.A.Židíková)"
+              ]
+            }
+          ],
+          "notes": []
+        },
+        {
+          "date": "2026-12-20",
+          "feast": "Sv.Otcov",
+          "events": [
+            {
+              "time": "08:00",
+              "town": "Hromoš",
+              "details": [
+                "* jub.František s rod.",
+                "(r.Rybovičova)"
+              ]
+            },
+            {
+              "time": "09:30",
+              "town": "Bajerovce",
+              "details": [
+                "* rod.Mindekova 127"
+              ]
+            },
+            {
+              "time": "10:45",
+              "town": "Šambron",
+              "details": [
+                "* veriaci farnosti /csl./"
+              ]
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
       "start": "2026-12-07",
       "end": "2026-12-13",
       "source": "https://www.mojakomunita.sk/web/gkc-farnost-sambron/poriadok-bohosluzieb/-/blogs/liturgicky-pori-466",
@@ -571,149 +731,6 @@
           "notes": []
         }
       ]
-    },
-    {
-      "start": "2026-11-09",
-      "end": "2026-11-15",
-      "source": "https://www.mojakomunita.sk/web/gkc-farnost-sambron/poriadok-bohosluzieb/-/blogs/liturgicky-pori-462",
-      "days": [
-        {
-          "date": "2026-11-09",
-          "feast": "Prep.Matróna a Teoktista",
-          "events": [
-            {
-              "time": "17:30",
-              "town": "Šambron",
-              "details": [
-                "+ Ľuboš Ridilla",
-                "(r.Koršňakova)"
-              ]
-            }
-          ],
-          "notes": []
-        },
-        {
-          "date": "2026-11-10",
-          "feast": "Sv.ap.Erast a ost.",
-          "events": [
-            {
-              "time": "15:45",
-              "town": "Hromoš",
-              "details": [
-                "* Jaroslav",
-                "(r.Gerykova)"
-              ]
-            },
-            {
-              "time": "17:30",
-              "town": "Šambron",
-              "details": [
-                "+ Mária Petrusová 85",
-                "(r.Kotrusova)"
-              ]
-            }
-          ],
-          "notes": []
-        },
-        {
-          "date": "2026-11-11",
-          "feast": "Sv.muč.Ménas a ost.",
-          "events": [
-            {
-              "time": "17:30",
-              "town": "Šambron",
-              "details": [
-                "+ Mária Bialková 94",
-                "(d.Ľ.Semanová)"
-              ]
-            }
-          ],
-          "notes": []
-        },
-        {
-          "date": "2026-11-12",
-          "feast": "Sv.hieromuč. Jozafát",
-          "events": [
-            {
-              "time": "09:00",
-              "town": "Šambron",
-              "details": [
-                "+ Andrej, Anna, …",
-                "(d.M.Šprochová)"
-              ]
-            }
-          ],
-          "notes": []
-        },
-        {
-          "date": "2026-11-13",
-          "feast": "Sv.Ján Zlatoústy /VOĽNICA/",
-          "events": [
-            {
-              "time": "15:45",
-              "town": "Bajerovce",
-              "details": [
-                "+ Anna Sekeráková 121",
-                "(z pohrebu)"
-              ]
-            },
-            {
-              "time": "17:30",
-              "town": "Šambron",
-              "details": [
-                "* obyvat. Šambrona /slov./",
-                "(r.bohuznama)"
-              ]
-            }
-          ],
-          "notes": []
-        },
-        {
-          "date": "2026-11-14",
-          "feast": "Sv.ap.Filip",
-          "events": [
-            {
-              "time": "09:00",
-              "town": "Šambron",
-              "details": [
-                "+ Mária Petrusová 90",
-                "(d.M.Mindeková 58)"
-              ]
-            }
-          ],
-          "notes": []
-        },
-        {
-          "date": "2026-11-15",
-          "feast": "XXV.po 50-ici ZAČIATOK FILIPOVKY",
-          "events": [
-            {
-              "time": "08:00",
-              "town": "Hromoš",
-              "details": [
-                "* Marián, Róbert s rod.",
-                "(r.Knapikova)"
-              ]
-            },
-            {
-              "time": "09:15",
-              "town": "Bajerovce",
-              "details": [
-                "* Ján, Mária, …",
-                "(r.Sekerákova 5)"
-              ]
-            },
-            {
-              "time": "10:30",
-              "town": "Šambron",
-              "details": [
-                "* veriaci farnosti /slov./"
-              ]
-            }
-          ],
-          "notes": []
-        }
-      ]
     }
   ],
   "announcements": [
@@ -748,6 +765,6 @@
       "links": []
     }
   ],
-  "lastCheckedAt": "2026-12-13T09:35:06+01:00",
+  "lastCheckedAt": "2026-12-14T02:54:41+01:00",
   "partialCheck": false
 }
